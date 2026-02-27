@@ -6,7 +6,7 @@ export function Header() {
             <h1>Portifólio</h1>
             <nav>
                 <ul>
-                    <a href="#sobremim">Sobre mim</a>
+                    <a href="#sobreMim">Sobre mim</a>
                     <a href="#contato">Contatos</a>
                 </ul>
             </nav>
